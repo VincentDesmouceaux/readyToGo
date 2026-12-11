@@ -1,9 +1,9 @@
 import "./App.css";
 
-import { useState } from "react";
+
 
 function App() {
-  const [active, setActive] = useState(false);
+  const active = false;
 
   return (
     <div className="main">
@@ -12,7 +12,7 @@ function App() {
           <button
             style={{
               background: active ? "white" : "purple",
-              textColor: "white",
+              color: "white",
             }}
           >
             ON
